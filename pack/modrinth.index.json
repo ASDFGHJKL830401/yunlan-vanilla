@@ -1,11 +1,11 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "1.12.1",
-  "name": "云澜 原版 1.12.1",
-  "summary": "Minecraft 1.12.1 纯原版客户端（无模组）",
+  "versionId": "1.21.1",
+  "name": "云澜 原版 1.21.1",
+  "summary": "Minecraft 1.21.1 纯原版客户端（无模组）",
   "files": [],
   "dependencies": {
-    "minecraft": "1.12.1"
+    "minecraft": "1.21.1"
   }
 }
